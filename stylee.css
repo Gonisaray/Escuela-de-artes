@@ -24,11 +24,54 @@ a{
     text-decoration: none;
     color:black;
 }
+/* HOVER */
 
-a:hover{
+.hover:hover{
     color:#ff0061;
    font-size: 18px;
 }
+
 th{
     width:14.28%;
 }
+
+/*Imagenes cuadricula*/
+.ciclos { 
+    display:grid;
+    grid-template-columns:1fr;
+    gap: 16 px;
+
+}
+
+@media(min-width:900px){
+    .ciclos{
+        grid-template-columns:repeat(2, 1fr);
+    }
+}
+@media(min-width:1300px){
+    .ciclos{
+        grid-template-columns:repeat(3, 1fr);
+    }
+}
+.ciclo {
+    width:90%;
+    height:90%;
+    
+
+}
+.ciclod { 
+    background-color: ;
+    display: flex;
+    overflow: hidden;
+    flex-direction: column;
+    align-items: center;
+     /* Centra horizontalmente los elementos */}
+ p{
+    text-align: center;
+ }
+ .texto:hover{
+    color:#ff0061;
+}
+.ciclo:hover{
+    transform: scale(1.05);
+   }
